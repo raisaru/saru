@@ -6,8 +6,13 @@ export default function ContactSection() {
   const ref = useScrollReveal()
 
   return (
-    <section id="contact">
-      <div ref={ref} className={`${styles.container} reveal`}>
+    <section
+      id="contact"
+      ref={ref}
+      className="reveal"
+      data-aos="fade-up"
+    >
+      <div className={styles.container}>
         <div className={styles.infocontent}>
           <div className={styles.infoWrapper}>
             <div className={styles.status}>
@@ -17,7 +22,7 @@ export default function ContactSection() {
 
             <p className={styles.desc}>
               Based in <strong>Kathmandu, Nepal</strong>. Building custom WordPress
-              websites as a <strong>Junior WordPress Developer</strong> at
+              websites as a <strong>WordPress Developer</strong> at
               <strong> Parijat InfoTech</strong>.
             </p>
           </div>

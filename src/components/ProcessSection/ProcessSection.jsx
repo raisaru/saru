@@ -56,9 +56,15 @@ function Step({ num, title, desc, highlight, delay }) {
 
 export default function ProcessSection() {
   const headingRef = useScrollReveal()
+  const sectionRef = useScrollReveal()
 
   return (
-    <section id="process">
+    <section
+      id="process"
+      ref={sectionRef}
+      className="reveal"
+      data-aos="fade-up"
+    >
       <h3 ref={headingRef} className="section-heading reveal">My Development Process</h3>
       <div className={styles.grid}>
         {STEPS.map((step, index) => (

@@ -318,10 +318,27 @@ export default function ContactForm() {
         body: JSON.stringify(fields),
       })
 
-      const data = await response.json()
+      const responseText = await response.text()
+      let data
+
+      if (responseText) {
+        try {
+          data = JSON.parse(responseText)
+        } catch {
+          throw new Error(
+            `The server returned an invalid response (HTTP ${response.status}).`,
+          )
+        }
+      }
 
       if (!response.ok) {
-        throw new Error(data.message || 'Something went wrong.')
+        throw new Error(
+          data?.message || `The request failed (HTTP ${response.status}).`,
+        )
+      }
+
+      if (!data) {
+        throw new Error('The server returned an empty response. Please try again later.')
       }
 
       setSuccess(true)

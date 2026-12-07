@@ -17,6 +17,19 @@ export default async function handler(req, res) {
     }
 
     try {
+        const requiredEnv = ["EMAIL_USER", "EMAIL_PASS", "ADMIN_EMAIL"];
+        const missingEnv = requiredEnv.filter((key) => !process.env[key]);
+
+        if (missingEnv.length) {
+            const configError = `Email service is not configured. Missing: ${missingEnv.join(", ")}`;
+            console.error(configError);
+
+            return res.status(500).json({
+                success: false,
+                message: configError,
+            });
+        }
+
         const { name, email, subject, message } = req.body;
 
         // Send email to Admin
@@ -68,7 +81,7 @@ export default async function handler(req, res) {
 
         return res.status(500).json({
             success: false,
-            message: "Failed to send email",
+            message: "Failed to send email. Check the server terminal for details.",
         });
     }
 }

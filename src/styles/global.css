@@ -23,6 +23,8 @@
   --accent-contrast: #04141a;
   --danger: #ff4d6d;
   --danger-soft: rgba(255, 77, 109, 0.1);
+  --ambient-one: rgba(0, 212, 255, 0.1);
+  --ambient-two: rgba(0, 153, 212, 0.05);
 
   --text: #ffffff;
   --text-muted: #ffffff;
@@ -61,6 +63,8 @@
   --accent-contrast: #ffffff;
   --danger: #d6304f;
   --danger-soft: rgba(214, 48, 79, 0.1);
+  --ambient-one: rgba(0, 111, 143, 0.06);
+  --ambient-two: rgba(0, 111, 143, 0.025);
 
   --text: #000000;
   --text-muted: #000000;
@@ -98,6 +102,8 @@ body * {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-mono);
@@ -105,6 +111,27 @@ body {
   min-height: 100vh;
   font-weight: 300;
   letter-spacing: 0.01em;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: -14%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 28% 30%, var(--ambient-one), transparent 58%),
+    radial-gradient(ellipse at 75% 72%, var(--ambient-two), transparent 55%);
+  filter: blur(48px);
+  transform: translate3d(-3%, -2%, 0) scale(1);
+  animation: ambientDrift 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes ambientDrift {
+  to {
+    transform: translate3d(3%, 2%, 0) scale(1.08);
+  }
 }
 
 ::selection {
@@ -135,6 +162,8 @@ a {
 
 /* ─── Page Layout ─── */
 .page-wrapper {
+  position: relative;
+  z-index: 2;
   max-width: 1240px;
   padding: 0 28px;
   margin: 0 auto;
@@ -247,6 +276,11 @@ section {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  body::before {
+    animation: none;
+    transform: none;
   }
 }
 

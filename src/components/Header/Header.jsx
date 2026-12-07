@@ -43,7 +43,7 @@ export default function Header({ activeSection, theme, onToggleTheme }) {
         </h1>
 
         <h2 className={`${styles.heroTitle} hero-enter-2`}>
-          Junior Frontend & WordPress Developer
+          Frontend & WordPress Developer
         </h2>
 
         {/* <p className={`${styles.heroSubtitle} hero-enter-3`}>

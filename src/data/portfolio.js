@@ -75,7 +75,7 @@ export const WP_SERVICES = [
     title: 'Dynamic Content Integration',
     desc: 'Build dynamic websites using ACF/SCF, custom post types, taxonomies, and reusable WordPress templates.',
   },
-  
+
   // {
   //   title: 'Custom Functionality',
   //   desc: 'Develop custom features and template functionality with PHP to meet specific project requirements.',
@@ -132,6 +132,13 @@ export const PROJECTS = [
     liveUrl: 'https://www.megumi-food.com/',
   },
   {
+    title: 'Madam-bo',
+    desc: 'Built the entire frontend of the website from scratch using HTML5, SCSS, and JavaScript, crafting a responsive layout, interactive step-by-step inquiry flow, and custom form UI.',
+    highlight: 'Full Frontend & Responsive UI Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://madam-bo.com/',
+  },
+  {
     title: 'Navi',
     desc: 'Built the frontend of the website with HTML, SCSS, and JavaScript, ensuring a responsive and interactive user experience. Additionally, implemented the dynamic map section by integrating WordPress and PHP to display location-based content.',
     highlight: 'Frontend Development & WordPress Map Integration',
@@ -145,6 +152,15 @@ export const PROJECTS = [
     tags: ['HTML5', 'JavaScript', 'SCSS'],
     liveUrl: 'https://mcmcompany.tokyo/',
   },
+
+  {
+    title: 'Megumi Kodomoen',
+    desc: 'Developed the complete frontend of the website from scratch using HTML5, SCSS, and JavaScript, delivering a responsive and child-friendly user interface. Also contributed to backend functionality using WordPress and PHP to support dynamic content updates.',
+    highlight: 'Full Frontend Development & WordPress Integration',
+    tags: ['HTML5', 'SCSS', 'JavaScript', 'WordPress', 'PHP'],
+    liveUrl: 'https://megumi-yochien.ed.jp/',
+  },
+
   {
     title: 'Ofukuwake',
     desc: 'Contributed to the frontend development of the website by building responsive page layouts and interactive UI components using HTML, SCSS, and JavaScript. Collaborated with the development team to deliver a consistent and user-friendly experience across desktop, tablet, and mobile devices.',
@@ -172,5 +188,76 @@ export const PROJECTS = [
     highlight: 'Frontend Development',
     tags: ['HTML5', 'JavaScript', 'SCSS'],
     liveUrl: 'https://www.to-chu.co.jp/kaitori/',
+  },
+  {
+    title: 'AniMeEon',
+    desc: 'Developed the complete frontend code of the website from scratch using HTML5, SCSS, and JavaScript, building responsive layouts and interactive UI components to deliver a seamless user experience across desktop, tablet, and mobile devices.',
+    highlight: 'Complete Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://animeeon.com/',
+  },
+
+  {
+    title: 'Dunx Inc',
+    desc: 'Developed the complete frontend of the website from scratch using HTML5, SCSS, and JavaScript, delivering responsive layouts and interactive UI components across all devices. Also implemented backend functionality for selected sections to support dynamic content and site features.',
+    highlight: 'Full Frontend Development & Backend Integration',
+    tags: ['HTML5', 'SCSS', 'JavaScript', 'WordPress', 'PHP'],
+    liveUrl: 'https://dunx.co.jp/',
+  },
+
+  {
+    title: 'GEOSTR Corporation',
+    desc: 'Collaborated as part of a frontend team to build selected pages and UI sections of the corporate website using HTML5, SCSS, and JavaScript, ensuring responsive layouts and consistent styling across devices.',
+    highlight: 'Collaborative Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://www.geostr.co.jp/',
+  },
+
+  {
+    title: 'Hokuriku',
+    desc: 'Collaborated with the development team to build the newly redesigned Contact page and additional inner pages of the corporate website. Handled both frontend UI implementation using HTML5, SCSS, and JavaScript, as well as backend form and dynamic content integration.',
+    highlight: 'Frontend & Backend Page Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript', 'WordPress', 'PHP'],
+    liveUrl: 'https://www.hdk.co.jp/',
+  },
+
+  {
+    title: 'KOUYO GROUP Recruitment',
+    desc: 'Collaborated as part of a frontend team to build selected pages and interactive sections of the recruitment portal using HTML5, SCSS, and JavaScript, ensuring responsive layouts and smooth user navigation across devices.',
+    highlight: 'Collaborative Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://www.kouyo-group.com/',
+  },
+
+  {
+    title: 'JV BROS',
+    desc: 'Developed the frontend of the Japan–Vietnam recruitment and placement website using HTML5, SCSS, and JavaScript, crafting responsive layouts and interactive UI components for a smooth experience across desktop, tablet, and mobile devices.',
+    highlight: 'Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://www.jvbros.co.jp/',
+  },
+
+  {
+    title: 'Mcm & Company, Inc.',
+    desc: 'Developed the frontend for selected sections of the corporate website using HTML5, SCSS, and JavaScript, implementing responsive layouts and interactive UI elements across devices.',
+    highlight: 'Section Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://mcmcompany.tokyo/',
+  },
+
+  {
+    title: 'Mie University Metaverse Yuzokan',
+    desc: 'Built the frontend for selected sections of the virtual campus initiative website using HTML5, SCSS, and JavaScript, ensuring responsive layouts and clean UI presentation across devices.',
+    highlight: 'Section Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://www.cc.mie-u.ac.jp/~suzuki/yuzokan/',
+  },
+
+  {
+    title: 'TOCHU iBuyer',
+    desc: 'Collaborated as part of a frontend team to build selected pages and interactive UI sections of the real estate valuation platform using HTML5, SCSS, and JavaScript, ensuring responsive layouts across devices.',
+    highlight: 'Collaborative Frontend Development',
+    tags: ['HTML5', 'SCSS', 'JavaScript'],
+    liveUrl: 'https://www.to-chu.co.jp/ibuyer/',
   },
 ]

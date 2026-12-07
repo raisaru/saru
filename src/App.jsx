@@ -13,6 +13,7 @@ import ServiceCard from './components/ServiceCard/ServiceCard'
 import ProjectCard from './components/ProjectCard/ProjectCard'
 import ProcessSection from './components/ProcessSection/ProcessSection'
 import ContactSection from './components/ContactSection/ContactSection'
+import NetworkBackground from './components/NetworkBackground/NetworkBackground'
 import {
   SKILLS,
   FRONTEND_CARDS,
@@ -99,6 +100,10 @@ export default function App() {
 
   const aboutRef1 = useScrollReveal({}, 0)
   const aboutRef2 = useScrollReveal({}, 120)
+  const skillsSectionRef = useScrollReveal()
+  const frontendSectionRef = useScrollReveal()
+  const servicesSectionRef = useScrollReveal()
+  const workSectionRef = useScrollReveal()
 
 
 
@@ -124,6 +129,7 @@ export default function App() {
 
   return (
     <>
+      <NetworkBackground />
       {/* <div id="flashlight" className="flashlight" /> */}
       {/* <div id="flashlight" className={styles.flashlight} style={{ display: theme === 'light' ? 'none' : undefined, }} /> */}
       {/* <div id="glasslight" className={styles.glasslight}></div> */}
@@ -134,12 +140,17 @@ export default function App() {
           <Header activeSection={activeSection} theme={theme} onToggleTheme={toggle} />
           <main className={styles.mainContent}>
             {/* About */}
-            <section id="about">
+            <section
+              id="about"
+              ref={aboutRef1}
+              className="reveal"
+              data-aos="fade-up"
+            >
               <RevealHeading>About Me</RevealHeading>
               <div className={styles.aboutGrid}>
                 <div className={styles.aboutContent}>
                   <p ref={aboutRef2} className={`${styles.aboutText} reveal`}>
-                    Hi, I'm <strong>Saru Rai</strong>, a Junior Frontend & WordPress
+                    Hi, I'm <strong>Saru Rai</strong>, a Frontend & WordPress
                     Developer passionate about building responsive, modern, and
                     user-friendly websites using React, JavaScript, PHP, and WordPress.
                     I specialize in developing custom WordPress themes, reusable
@@ -173,7 +184,12 @@ export default function App() {
             </section>
 
             {/* Technical Skills */}
-            <section id="skills">
+            <section
+              id="skills"
+              ref={skillsSectionRef}
+              className="reveal"
+              data-aos="fade-up"
+            >
               <RevealHeading>Technical Skills</RevealHeading>
               <div className={styles.skillsRow}>
                 {SKILLS.map((skill, index) => (
@@ -182,7 +198,12 @@ export default function App() {
             </section>
 
             {/* Frontend */}
-            <section id="frontend" className={styles.serviceSection}>
+            <section
+              id="frontend"
+              ref={frontendSectionRef}
+              className={`${styles.serviceSection} reveal`}
+              data-aos="fade-up"
+            >
               <RevealHeading>Frontend Development</RevealHeading>
 
               <div className={styles.serviceGrid}>
@@ -192,7 +213,12 @@ export default function App() {
             </section>
 
             {/* WordPress */}
-            <section id="services" className={styles.serviceSection} >
+            <section
+              id="services"
+              ref={servicesSectionRef}
+              className={`${styles.serviceSection} reveal`}
+              data-aos="fade-up"
+            >
               <RevealHeading>WordPress Development</RevealHeading>
               <div className={styles.serviceGrid}>
                 {WP_SERVICES.map((service, index) => (
@@ -201,7 +227,12 @@ export default function App() {
             </section>
 
             {/* Projects */}
-            <section id="work" className={styles.workSection}>
+            <section
+              id="work"
+              ref={workSectionRef}
+              className={`${styles.workSection} reveal`}
+              data-aos="fade-up"
+            >
               <RevealHeading>Featured Projects</RevealHeading>
 
               <Swiper
