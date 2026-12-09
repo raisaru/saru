@@ -55,29 +55,6 @@
   background: var(--surface);
   position: relative;
   overflow: hidden;
-  transition:
-    border-color 0.3s ease,
-    transform 0.3s ease,
-    background-color 0.3s ease;
-}
-
-.snapshot > div::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 100% 0%, var(--accent-soft), transparent 60%);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.snapshot > div:hover {
-  border-color: var(--accent);
-  background: var(--surface2);
-  transform: translateY(-3px);
-}
-
-.snapshot > div:hover::before {
-  opacity: 1;
 }
 
 .snapshot span {
@@ -121,15 +98,16 @@
   padding: 22px 20px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
-  transition: all 0.3s ease;
   cursor: default;
-}
 
-.skillItem:hover {
-  border-color: var(--accent);
-  background: var(--surface2);
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-sm);
+  @media (max-width: 767px) {
+    flex: 1 1 calc(50% - 16px);
+    min-width: 0;
+  }
+  @media (max-width: 576px) {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
 }
 
 .skillItem strong {
@@ -195,7 +173,7 @@
     flex: 1 1 calc(50% - 16px);
   }
 
-  .skillItem,
+  /* .skillItem, */
   .serviceGrid > * {
     flex: 1 1 calc(50% - 16px);
   }
@@ -218,15 +196,16 @@
     display: block;
   }
 
-  .snapshot {
-    flex-direction: column;
-  }
-
   .snapshot > *,
-  .skillItem,
+  /* .skillItem, */
   .serviceGrid > * {
     flex: 1 1 100%;
     max-width: 100%;
+  }
+}
+@media (max-width: 576px) {
+  .snapshot {
+    flex-direction: column;
   }
 }
 
@@ -269,12 +248,6 @@
   background: transparent;
   color: var(--text);
   cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.viewMoreBtn:hover {
-  background: var(--text);
-  color: var(--bg);
 }
 
 .glasslight {
@@ -375,13 +348,6 @@
     border-color 0.3s ease;
 }
 
-/* Hover */
-.projectSwiper :global(.swiper-button-prev:hover),
-.projectSwiper :global(.swiper-button-next:hover) {
-  background: var(--accent-soft); /* Changed */
-  border-color: var(--accent);
-}
-
 /* Disabled button */
 .projectSwiper :global(.swiper-button-disabled) {
   opacity: 0.35;
@@ -421,6 +387,7 @@ svg {
   left: unset;
   /* transform: translateX(-50%); */
   width: auto;
+  text-align: right;
 
   @media (max-width: 991px) {
     width: 60%;
@@ -497,14 +464,6 @@ svg {
   pointer-events: none;
 }
 
-.scrollTop:hover {
-  background: var(--accent);
-  color: var(--accent-contrast);
-  border-color: var(--accent);
-  transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 0 20px var(--accent-glow);
-}
-
 .scrollTop:active {
   transform: translateY(-2px) scale(0.98);
 }
@@ -515,5 +474,67 @@ svg {
     bottom: 16px;
     width: 46px;
     height: 46px;
+  }
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .snapshot > div {
+    transition:
+      border-color 0.3s ease,
+      transform 0.3s ease,
+      background-color 0.3s ease;
+  }
+
+  .snapshot > div::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 100% 0%, var(--accent-soft), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .snapshot > div:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
+    transform: translateY(-3px);
+  }
+
+  .snapshot > div:hover::before {
+    opacity: 1;
+  }
+
+  .skillItem {
+    transition: all 0.3s ease;
+  }
+
+  .skillItem:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .viewMoreBtn {
+    transition: all 0.3s ease;
+  }
+
+  .viewMoreBtn:hover {
+    background: var(--text);
+    color: var(--bg);
+  }
+
+  .projectSwiper :global(.swiper-button-prev:hover),
+  .projectSwiper :global(.swiper-button-next:hover) {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+  }
+
+  .scrollTop:hover {
+    background: var(--accent);
+    color: var(--accent-contrast);
+    border-color: var(--accent);
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 20px var(--accent-glow);
   }
 }

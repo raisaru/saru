@@ -23,16 +23,16 @@ export default function NetworkBackground() {
     let pointerX = -1000
     let pointerY = -1000
     let accent = ''
-    let lineOpacity = 0.11
-    let particleOpacity = 0.32
+    let lineOpacity = 0.32
+    let particleOpacity = 0.82
 
     const updateTheme = () => {
       const root = document.documentElement
       const isLight = root.getAttribute('data-theme') === 'light'
 
       accent = getComputedStyle(root).getPropertyValue('--accent').trim()
-      lineOpacity = isLight ? 0.18 : 0.2
-      particleOpacity = isLight ? 0.42 : 0.46
+      lineOpacity = isLight ? 0.34 : 0.32
+      particleOpacity = isLight ? 0.8 : 0.82
     }
 
     const trackPointer = (event) => {

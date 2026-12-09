@@ -65,6 +65,14 @@ export default function Header({ activeSection, theme, onToggleTheme }) {
           </ul>
         </nav>
 
+        <a
+          href="/Saru-Rai-CV.pdf"
+          download="Saru-Rai-CV.pdf"
+          className={`${styles.resumeLink} hero-enter-5`}
+        >
+          Download CV
+        </a>
+
         <ul className={`${styles.social} hero-enter-5`}>
           {SOCIAL_LINKS.map(({ key, label, url }) => (
             <li key={key} className={styles.socialItem}>

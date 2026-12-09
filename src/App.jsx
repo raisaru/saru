@@ -150,14 +150,15 @@ export default function App() {
               <div className={styles.aboutGrid}>
                 <div className={styles.aboutContent}>
                   <p ref={aboutRef2} className={`${styles.aboutText} reveal`}>
-                    Hi, I'm <strong>Saru Rai</strong>, a Frontend & WordPress
-                    Developer passionate about building responsive, modern, and
-                    user-friendly websites using React, JavaScript, PHP, and WordPress.
-                    I specialize in developing custom WordPress themes, reusable
-                    frontend components, and interactive web applications. I enjoy
-                    transforming UI designs into functional websites with clean,
-                    maintainable code while continuously learning new technologies and
-                    best development practices.
+                    I'm <strong>Saru Rai</strong>, a frontend and WordPress
+                    developer based in Kathmandu, Nepal. I build responsive,
+                    user-friendly interfaces with HTML5, CSS3, SCSS, JavaScript,
+                    and React. I also develop custom WordPress themes and PHP
+                    features, including Custom Post Types (CPTs), dynamic content
+                    with ACF or SCF, and Contact Form 7 integrations. I enjoy
+                    collaborating with teams to turn designs and requirements into
+                    polished, maintainable websites, with attention to performance
+                    and technical SEO.
                   </p>
                 </div>
 
@@ -175,8 +176,8 @@ export default function App() {
                     <span>02</span>
                     <strong>WordPress Development</strong>
                     <p>
-                      Creating custom themes, ACF-based websites, custom post
-                      types, reusable components, and optimized layouts.
+                      Developing custom themes and PHP features with CPTs, ACF,
+                      SCF, and Contact Form 7.
                     </p>
                   </div>
                 </div>
@@ -250,6 +251,12 @@ export default function App() {
                     slidesPerView: 1,
                   },
                   576: {
+                    slidesPerView: 1.5,
+                  },
+                  767: {
+                    slidesPerView: 2,
+                  },
+                  801: {
                     slidesPerView: 1.5,
                   },
                   992: {

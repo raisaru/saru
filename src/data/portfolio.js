@@ -33,12 +33,12 @@ export const SOCIAL_LINKS = [
 
 // ─── Tech Stack ───────────────────────────────────────────────
 export const SKILLS = [
-  { title: 'Modern JS', sub: 'DOM Logic' },
-  { title: 'SCSS / SASS', sub: 'Modular Styling' },
-  { title: 'PHP / SQL', sub: 'WordPress Core' },
-  { title: 'Flex & Grid', sub: 'Responsive Layouts' },
-  { title: 'Gutenberg', sub: 'Block Development' },
-  { title: 'Optimization', sub: 'Lighthouse & SEO' },
+  { title: 'HTML5 & CSS3', sub: 'Responsive interfaces' },
+  { title: 'SCSS / Sass', sub: 'Modular, maintainable styling' },
+  { title: 'JavaScript & React', sub: 'Interactive, reusable UI' },
+  { title: 'WordPress & PHP', sub: 'Custom themes and features' },
+  { title: 'WordPress CMS', sub: 'CPT • ACF • SCF • Contact Form 7' },
+  { title: 'Tools & Workflow', sub: 'MySQL • Git/GitHub • Figma • Photoshop • Adobe XD' },
 ]
 
 // ─── Frontend Cards ───────────────────────────────────────────
@@ -90,7 +90,7 @@ export const WP_SERVICES = [
 export const PROJECTS = [
   {
     title: 'Office Minami',
-    desc: 'Contributed to both frontend and backend development of a custom WordPress website. Developed responsive page layouts using HTML, SCSS, and JavaScript, and implemented dynamic functionality with PHP and SCF, including custom templates, reusable components, and content management.',
+    desc: 'Contributed to frontend and WordPress development for a custom website. Built responsive page layouts with HTML, SCSS, and JavaScript, and implemented PHP templates, reusable components, and dynamic content using SCF.',
     highlight: 'Frontend & Dynamic WordPress Development',
     tags: ['WordPress', 'PHP', 'JavaScript', 'SCF', 'HTML5', 'SCSS'],
     // image: minamiImg,
@@ -99,7 +99,7 @@ export const PROJECTS = [
   },
   {
     title: 'Livable Staff',
-    desc: 'Contributed to both frontend and backend development of a custom WordPress website. Developed responsive page layouts using HTML, SCSS, and JavaScript, and assisted in making selected pages and sections dynamic by integrating ACF fields and PHP templates.',
+    desc: 'Contributed to frontend development and WordPress integration for a custom website. Built responsive layouts with HTML, SCSS, and JavaScript, and connected selected sections to dynamic content using ACF fields and PHP templates.',
     highlight: 'Frontend Development & WordPress Integration',
     tags: ['WordPress', 'PHP', 'JavaScript', 'ACF', 'HTML5', 'SCSS'],
     // image: livableImg,
@@ -108,7 +108,7 @@ export const PROJECTS = [
   },
   {
     title: 'Daituu',
-    desc: 'Assisted in the frontend development of the website by building responsive page layouts and interactive UI components using HTML, SCSS, and JavaScript. Collaborated with the development team to ensure a consistent and user-friendly experience across desktop, tablet, and mobile devices.',
+    desc: 'Contributed to frontend development by building responsive layouts and interactive components with HTML, SCSS, and JavaScript. Collaborated with the team to deliver a consistent experience across desktop, tablet, and mobile devices.',
     highlight: 'Frontend Development',
     tags: ['HTML5', 'JavaScript', 'SCSS'],
     image: daituuImg,
@@ -117,7 +117,7 @@ export const PROJECTS = [
   },
   {
     title: 'Visnex',
-    desc: 'Contributed to both frontend and backend development of the website. Developed responsive page layouts and interactive UI components using HTML, SCSS, and JavaScript, and assisted in making selected sections dynamic by integrating PHP and SCF.',
+    desc: 'Contributed to frontend development and WordPress integration. Built responsive layouts and interactive components with HTML, SCSS, and JavaScript, and helped make selected sections dynamic using PHP and SCF.',
     highlight: 'Frontend Development & Dynamic Integration',
     tags: ['WordPress', 'PHP', 'HTML5', 'JavaScript', 'SCF', 'SCSS'],
     // image: visnexImg,

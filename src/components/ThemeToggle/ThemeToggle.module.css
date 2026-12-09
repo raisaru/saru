@@ -74,6 +74,8 @@
   user-select: none;
 }
 
-.toggle:hover .label {
-  color: var(--text);
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .toggle:hover .label {
+    color: var(--text);
+  }
 }
